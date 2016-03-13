@@ -1,0 +1,1 @@
+[JQX WIDGETS - JS EDITOR](http://jqwidgets.com/jquery-widgets-demo/demos/jqxeditor/index.htm#demos/jqxeditor/javascript-editor-custom-toolbar-items.htm)
