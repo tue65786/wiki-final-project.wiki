@@ -1,6 +1,6 @@
 Welcome to the wiki-final-project wiki!
 
-UI
+ui[UI]
 
 
 
